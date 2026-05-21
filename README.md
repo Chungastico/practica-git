@@ -38,3 +38,12 @@ Ofrecemos transferencias, pagos, cobros y gestión de cuentas a través de una A
 ## Contribuir
 
 Lee [CONTRIBUTING.md](CONTRIBUTING.md) antes de abrir un Pull Request.
+
+## Arquitectura
+
+NovaBanco está construido sobre una arquitectura de **microservicios**:
+
+- **Gateway**: punto de entrada único, maneja auth y rate limiting
+- **Core Banking**: lógica de cuentas y balances
+- **Payments Engine**: procesamiento de transferencias
+- **Notifications**: webhooks y alertas en tiempo real
