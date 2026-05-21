@@ -1,0 +1,17 @@
+# Variables de entorno — NUNCA commitear
+.env
+.env.local
+.env.*.local
+
+# Dependencias
+node_modules/
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema
+.DS_Store
+Thumbs.db
